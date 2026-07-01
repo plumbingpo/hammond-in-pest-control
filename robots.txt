@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hammondpestcontrolco.com/sitemap.xml
